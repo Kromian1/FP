@@ -4,6 +4,8 @@ body {
 
 main {
     background-color: #FFFEFE;
+    display: flex;
+    flex-direction: column;
 }
 
 h1 {
@@ -31,4 +33,10 @@ button {
 .terms {
     color: #666666;
     font-size: 14px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    column-gap: 22px;
 }

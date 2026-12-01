@@ -6,6 +6,11 @@ main {
     background-color: #FFFEFE;
     display: flex;
     flex-direction: column;
+    width: 582px;
+    height: 573px;
+    margin: 225px auto;
+    justify-content: center;
+    align-items: center;
 }
 
 h1 {
@@ -24,6 +29,8 @@ h1 {
 input {
     background-color: #F5F5F5;
     color: #999999;
+    width: 200px;
+    height: 45px;
 }
 
 button {
@@ -38,5 +45,14 @@ button {
 .form {
     display: flex;
     flex-direction: column;
-    column-gap: 22px;
+    row-gap: 22px;
+}
+
+.name {
+    flex: 1;
+}
+
+.submit {
+    width: 400px;
+    height: 44px;
 }

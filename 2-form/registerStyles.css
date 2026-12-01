@@ -26,7 +26,7 @@ h1 {
     font-size: 18px;
 }
 
-input {
+input:not([type="checkbox"]) {
     background-color: #F5F5F5;
     color: #999999;
     width: 200px;
@@ -40,6 +40,8 @@ button {
 .terms {
     color: #666666;
     font-size: 14px;
+    align-items: center;
+    display: flex;
 }
 
 .form {
@@ -49,14 +51,18 @@ button {
 }
 
 .name {
+    display: flex;
+}
+
+.name input {
     flex: 1;
 }
 
-.submit {
+.submit button {
     width: 400px;
     height: 44px;
-}
+    color: white;
+    border: none;
+    border-radius: 16px;
 
-.terms {
-    align-items: center;
 }

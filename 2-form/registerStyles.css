@@ -11,13 +11,17 @@ main {
     background-color: #FFFEFE;
     display: flex;
     flex-direction: column;
-    padding: 48px 0;
+    padding: 48px 80px;
     justify-content: center;
     align-items: center;
 }
 
 h1 {
     font-size: 36px;
+}
+
+.reg {
+    margin-bottom: 50px;
 }
 
 .in {
@@ -45,6 +49,7 @@ input::placeholder {
 
 button {
     background-color: #089FE0;
+    font-size: 18px;
 }
 
 .terms {
@@ -52,6 +57,7 @@ button {
     font-size: 14px;
     align-items: center;
     display: flex;
+    gap: 8px;
 }
 
 .form {

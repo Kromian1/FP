@@ -8,30 +8,30 @@
 <body>
     <main>
         <h1>Регистрация</h1>
-        <div>
+        <div class="reg">
             <span class="in">Уже есть аккаунт?</span> <a class="hrefin" href="#">Войти</a>
         </div>
-        <form action="/registration" method="post">
-            <div>
+        <form class="form" action="/registration" method="post">
+            <div class="item">
                 <input type="text" name="company" id="company" placeholder="Название компании">
                 <label for="company"></label>
             </div>
-            <div>
+            <div class="item name">
                 <input type="text" name="name" id="name" placeholder="Имя">
                 <label for="name"></label>
                 <input type="text" name="lastname" id="lastname" placeholder="Фамилия">
                 <label for="lastname"></label>
             </div>
-            <div>
+            <div class="item">
                 <input type="email" name="email" id="email" placeholder="E-mail" required>
                 <label for="email"></label>
             </div>
-            <div>
+            <div class="item submit">
                 <button type="submit">Зарегистрироваться</button>
             </div>
-            <div>
+            <div class="item terms">
                 <input type="checkbox" name="terms" id="terms" value="1" required>
-                <label class="terms" for="terms">Я прочитал и принимаю <a href="terms">Условия использования</a></label>
+                <label class="terms-label" for="terms">Я прочитал и принимаю <a href="terms">Условия использования</a></label>
             </div>
         </form>
     </main>
